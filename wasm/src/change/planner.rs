@@ -126,7 +126,7 @@ pub fn build_subinterface_description(
         });
 
     match vlan_desc {
-        Some(v) => format!("{},{}", v, base_desc),
+        Some(v) => format!("{},{}", base_desc, v),
         None => base_desc.to_string(),
     }
 }
