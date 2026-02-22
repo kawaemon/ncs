@@ -33,7 +33,7 @@ interface FortyGigE0/0/0/46
       "no interface FortyGigE0/0/0/46.300 l2transport",
       "",
       "interface FortyGigE0/0/0/46.400 l2transport",
-      "  description new,To:server1",
+      "  description To:server1,new",
       "  encapsulation dot1q 400",
       "  rewrite ingress tag pop 1 symmetric",
       "exit",

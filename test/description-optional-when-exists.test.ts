@@ -30,5 +30,5 @@ interface FortyGigE0/0/0/46
   const result = wasm.generate_change_config(baseConfig, changeInput);
 
   expect(result.changeOutput).toContain("interface FortyGigE0/0/0/46.400 l2transport");
-  expect(result.changeOutput).toContain("description new,To:server1");
+  expect(result.changeOutput).toContain("description To:server1,new");
 });

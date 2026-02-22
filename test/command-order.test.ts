@@ -40,7 +40,7 @@ exit
 no interface FortyGigE0/0/0/10.100 l2transport
 
 interface FortyGigE0/0/0/10.200 l2transport
-  description vlan200,new-desc
+  description new-desc,vlan200
   encapsulation dot1q 200
   rewrite ingress tag pop 1 symmetric
 exit
@@ -50,7 +50,7 @@ interface FortyGigE0/0/0/20
 exit
 
 interface FortyGigE0/0/0/20.200 l2transport
-  description vlan200,new-desc
+  description new-desc,vlan200
   encapsulation dot1q 200
   rewrite ingress tag pop 1 symmetric
 exit
